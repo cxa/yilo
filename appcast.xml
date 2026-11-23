@@ -3,6 +3,28 @@
     <channel>
         <title>YiYan</title>
         <item>
+            <title>261123.0</title>
+            <pubDate>Mon, 23 Nov 2026 22:44:20 +0800</pubDate>
+            <link>https://github.com/cxa/yilo</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2611.23.0</sparkle:version>
+            <sparkle:shortVersionString>261123.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## English
+
+- Yilo has a deep teal icon and matching colors, with a darker ocean palette at night.
+- On Mac, a small notification shows what you wrote and its translations when a learning record is ready. Click it to open that record.
+- Settings are grouped by topic. On Mac, you can open the main window or check for updates from the menu bar.
+
+## 简体中文
+
+- 《亦言》换上深海墨青图标，应用内配色也随之更新，深色外观使用更沉静的蓝黑色。
+- Mac 上翻译完成后会显示原句和译文。点一下通知，就能打开对应的学习记录。
+- 设置按用途分组。Mac 菜单栏可以直接打开主窗口或检查更新。
+]]></description>
+            <enclosure url="https://github.com/cxa/yilo/releases/download/v261123.0/Yilo-261123.0.dmg" length="8358257" type="application/octet-stream" sparkle:edSignature="5Tyj0Fq0QenY7K0OqNpt0T8OwW8Ia31x6WKleyKvTU31g6Leeebhy24x90M7Ijs1b8DXNvX5KG+qMWrZepriAg=="/>
+        </item>
+        <item>
             <title>261120.0</title>
             <pubDate>Fri, 20 Nov 2026 21:00:34 +0800</pubDate>
             <link>https://github.com/cxa/yilo</link>
@@ -95,20 +117,6 @@
 - 刷新记录时保留阅读位置，从索引跳转时定位更准确。
 ]]></description>
             <enclosure url="https://github.com/cxa/yilo/releases/download/v261117.0/Yilo-261117.0.dmg" length="6053111" type="application/octet-stream" sparkle:edSignature="qnzmKv5dYE4ZTCsS4Gr7Vnxm42zBHGeotnNw/z2tUtwyEW70jdZ580iMBTDbqV0LI1R5e2UxMZq2UKWurUAQBA=="/>
-        </item>
-        <item>
-            <title>261110.0</title>
-            <pubDate>Tue, 10 Nov 2026 13:37:09 +0800</pubDate>
-            <link>https://github.com/cxa/yilo</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
-            <sparkle:version>2611.10.0</sparkle:version>
-            <sparkle:shortVersionString>261110.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[修复润色词条的英文正文字号未随设置调整的问题，让文字按所选大小显示。
-
-Fixed English refinement text staying at its default size instead of following your text size setting.
-]]></description>
-            <enclosure url="https://github.com/cxa/yilo/releases/download/v261110.0/Yilo-261110.0.dmg" length="5916186" type="application/octet-stream" sparkle:edSignature="ToVNQMx5Z6y5EHXSIGF7nF7N3LfzIDbA+2ZnkZwVUphsZ7V88uJFQqQCoRNhNa2HI5RU3/acbNbCC2K42fmsCw=="/>
         </item>
     </channel>
 </rss>

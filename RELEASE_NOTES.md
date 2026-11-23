@@ -1,5 +1,21 @@
 # Release notes
 
+<!-- release-notes:261123.0:start -->
+## 261123.0
+
+### English
+
+- Yilo has a deep teal icon and matching colors, with a darker ocean palette at night.
+- On Mac, a small notification shows what you wrote and its translations when a learning record is ready. Click it to open that record.
+- Settings are grouped by topic. On Mac, you can open the main window or check for updates from the menu bar.
+
+### 简体中文
+
+- 《亦言》换上深海墨青图标，应用内配色也随之更新，深色外观使用更沉静的蓝黑色。
+- Mac 上翻译完成后会显示原句和译文。点一下通知，就能打开对应的学习记录。
+- 设置按用途分组。Mac 菜单栏可以直接打开主窗口或检查更新。
+
+<!-- release-notes:261123.0:end -->
 <!-- release-notes:261120.0:start -->
 ## 261120.0
 
