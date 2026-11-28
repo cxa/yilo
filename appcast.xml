@@ -3,6 +3,28 @@
     <channel>
         <title>YiYan</title>
         <item>
+            <title>261128.0</title>
+            <pubDate>Sat, 28 Nov 2026 21:35:41 +0800</pubDate>
+            <link>https://github.com/cxa/yilo</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2611.28.0</sparkle:version>
+            <sparkle:shortVersionString>261128.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## English
+
+- The Mac reading window has a centered title and a glass title bar that softly blurs the cards as they scroll behind it.
+- Each record has its own card. Cards alternate paper colors, and new cards gently slide into place as you scroll.
+- Drag the edge of the original-text index to make it wider or narrower. On small windows, the index button shows the current date or collection.
+
+## 简体中文
+
+- Mac 阅读窗口的应用名居中。卡片从液态玻璃标题栏后方滑过，文字会柔和虚化。
+- 每条记录独占一张卡片，两种纸色交替。滚动时，新卡片轻轻向上滑入。
+- 拖动原文索引的边缘即可调整宽度。窄窗口的索引按钮会显示当前日期或收藏、追问等列表名称。
+]]></description>
+            <enclosure url="https://github.com/cxa/yilo/releases/download/v261128.0/Yilo-261128.0.dmg" length="8391416" type="application/octet-stream" sparkle:edSignature="aC3BR0lTKA0Tw1sxJ/5lVwehotRz9TbvlAHUu3grs5QmGc3cU44dWL4XA2kNh0MHd45t9/oy6etLObgE9iH7Dw=="/>
+        </item>
+        <item>
             <title>261123.0</title>
             <pubDate>Mon, 23 Nov 2026 22:44:20 +0800</pubDate>
             <link>https://github.com/cxa/yilo</link>
@@ -93,30 +115,6 @@
 - 更快打开较长的学习记录，同时保持清晰的页面间隔和准确的索引跳转。
 ]]></description>
             <enclosure url="https://github.com/cxa/yilo/releases/download/v261117.1/Yilo-261117.1.dmg" length="6050547" type="application/octet-stream" sparkle:edSignature="1MYNgo31FUq6GDFS3Zc9zo688AN/AFvKyG9k1fuyPCdbKWYfw6yP2x8Q9hXBUPyf/7jtRxJwG9Iy8TNzYJWVCA=="/>
-        </item>
-        <item>
-            <title>261117.0</title>
-            <pubDate>Tue, 17 Nov 2026 19:29:17 +0800</pubDate>
-            <link>https://github.com/cxa/yilo</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
-            <sparkle:version>2611.17.0</sparkle:version>
-            <sparkle:shortVersionString>261117.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## English
-
-- Read each record as its own page, with translations, learning notes, and examples together.
-- Find a record quickly in the original-text index. Smaller windows keep the index in a floating panel.
-- Enjoy clearer typography, more distinct pages, and comfortable spacing in light and dark appearances.
-- Keep your place while records refresh, and land more accurately when jumping from the index.
-
-## 简体中文
-
-- 每条记录像一页纸，译文、对应的学习笔记与例句放在一起，阅读更连贯。
-- 左侧用原文快速索引，小窗口可打开浮动索引，给正文留出空间。
-- 调整字号、行距与页面间隔，明暗外观下层次更清晰，阅读更舒适。
-- 刷新记录时保留阅读位置，从索引跳转时定位更准确。
-]]></description>
-            <enclosure url="https://github.com/cxa/yilo/releases/download/v261117.0/Yilo-261117.0.dmg" length="6053111" type="application/octet-stream" sparkle:edSignature="qnzmKv5dYE4ZTCsS4Gr7Vnxm42zBHGeotnNw/z2tUtwyEW70jdZ580iMBTDbqV0LI1R5e2UxMZq2UKWurUAQBA=="/>
         </item>
     </channel>
 </rss>

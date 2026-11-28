@@ -1,5 +1,21 @@
 # Release notes
 
+<!-- release-notes:261128.0:start -->
+## 261128.0
+
+### English
+
+- The Mac reading window has a centered title and a glass title bar that softly blurs the cards as they scroll behind it.
+- Each record has its own card. Cards alternate paper colors, and new cards gently slide into place as you scroll.
+- Drag the edge of the original-text index to make it wider or narrower. On small windows, the index button shows the current date or collection.
+
+### 简体中文
+
+- Mac 阅读窗口的应用名居中。卡片从液态玻璃标题栏后方滑过，文字会柔和虚化。
+- 每条记录独占一张卡片，两种纸色交替。滚动时，新卡片轻轻向上滑入。
+- 拖动原文索引的边缘即可调整宽度。窄窗口的索引按钮会显示当前日期或收藏、追问等列表名称。
+
+<!-- release-notes:261128.0:end -->
 <!-- release-notes:261123.0:start -->
 ## 261123.0
 
