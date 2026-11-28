@@ -3,6 +3,26 @@
     <channel>
         <title>YiYan</title>
         <item>
+            <title>261129.0</title>
+            <pubDate>Sun, 29 Nov 2026 00:55:30 +0800</pubDate>
+            <link>https://github.com/cxa/yilo</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2611.29.0</sparkle:version>
+            <sparkle:shortVersionString>261129.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## English
+
+- Translation notifications stay visible while your pointer is over them. When you move it away, they resume where they left off.
+- The app name now appears in full in the reading window’s title bar.
+
+## 简体中文
+
+- 鼠标停在翻译通知上时，通知会一直显示。移开鼠标后，通知会继续倒计时，长内容也会接着翻页。
+- 阅读窗口的标题栏现在能完整显示《亦言》的应用名。
+]]></description>
+            <enclosure url="https://github.com/cxa/yilo/releases/download/v261129.0/Yilo-261129.0.dmg" length="8392759" type="application/octet-stream" sparkle:edSignature="dARocVVa10E71Y/nfw1EiMRriqQ8qRtcdv6qUl0MJihEA8rmmBVhBDTwpqt9EXJ87qt7ncx7F6fD+qtrfl1dAA=="/>
+        </item>
+        <item>
             <title>261128.0</title>
             <pubDate>Sat, 28 Nov 2026 21:35:41 +0800</pubDate>
             <link>https://github.com/cxa/yilo</link>
@@ -95,26 +115,6 @@
 - 调整日历图标、索引标题和记录文字的左侧对齐，界面更整齐。
 ]]></description>
             <enclosure url="https://github.com/cxa/yilo/releases/download/v261118.0/Yilo-261118.0.dmg" length="6087022" type="application/octet-stream" sparkle:edSignature="prdCuQsZkx7aMPm1zXnjL3s7TlCYtSTXWkC09PkGuR15+bUPQ3026c9tr32cq+Rcdz5HZrtXyWhlDX29vBK9Cw=="/>
-        </item>
-        <item>
-            <title>261117.1</title>
-            <pubDate>Tue, 17 Nov 2026 20:38:35 +0800</pubDate>
-            <link>https://github.com/cxa/yilo</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
-            <sparkle:version>2611.17.1</sparkle:version>
-            <sparkle:shortVersionString>261117.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## English
-
-- Greatly reduced memory use and made scrolling smoother when a day contains many learning records.
-- Open long learning histories faster, with consistent page spacing and accurate index jumps.
-
-## 简体中文
-
-- 大幅降低记录较多时的内存占用，让连续阅读和滚动更流畅。
-- 更快打开较长的学习记录，同时保持清晰的页面间隔和准确的索引跳转。
-]]></description>
-            <enclosure url="https://github.com/cxa/yilo/releases/download/v261117.1/Yilo-261117.1.dmg" length="6050547" type="application/octet-stream" sparkle:edSignature="1MYNgo31FUq6GDFS3Zc9zo688AN/AFvKyG9k1fuyPCdbKWYfw6yP2x8Q9hXBUPyf/7jtRxJwG9Iy8TNzYJWVCA=="/>
         </item>
     </channel>
 </rss>

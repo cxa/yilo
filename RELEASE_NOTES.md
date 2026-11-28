@@ -1,5 +1,19 @@
 # Release notes
 
+<!-- release-notes:261129.0:start -->
+## 261129.0
+
+### English
+
+- Translation notifications stay visible while your pointer is over them. When you move it away, they resume where they left off.
+- The app name now appears in full in the reading window’s title bar.
+
+### 简体中文
+
+- 鼠标停在翻译通知上时，通知会一直显示。移开鼠标后，通知会继续倒计时，长内容也会接着翻页。
+- 阅读窗口的标题栏现在能完整显示《亦言》的应用名。
+
+<!-- release-notes:261129.0:end -->
 <!-- release-notes:261128.0:start -->
 ## 261128.0
 
