@@ -1,5 +1,17 @@
 # Release notes
 
+<!-- release-notes:261205.0:start -->
+## 261205.0
+
+### English
+
+- Yilo no longer turns Codex’s automatic goal updates into learning records.
+
+### 简体中文
+
+- Codex 自动发送的目标状态更新不再出现在《亦言》的学习记录里。
+
+<!-- release-notes:261205.0:end -->
 <!-- release-notes:261129.0:start -->
 ## 261129.0
 
