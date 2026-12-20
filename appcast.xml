@@ -3,6 +3,24 @@
     <channel>
         <title>YiYan</title>
         <item>
+            <title>261220.0</title>
+            <pubDate>Sun, 20 Dec 2026 09:27:56 +0800</pubDate>
+            <link>https://github.com/cxa/yilo</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2612.20.0</sparkle:version>
+            <sparkle:shortVersionString>261220.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### English
+
+- Click the × in the top-left corner of a translation or refinement notification to dismiss it without opening a learning record.
+
+### 简体中文
+
+- 点击翻译通知或润色提示左上角的「×」就能关闭提示。关闭翻译通知时，不会打开学习记录。
+]]></description>
+            <enclosure url="https://github.com/cxa/yilo/releases/download/v261220.0/Yilo-261220.0.dmg" length="8367431" type="application/octet-stream" sparkle:edSignature="XxwurgNGIFzo51zP08M34Mhw403cP1lbj4VDpjgi0ZGA0CsUdWtFlNRSt84MDuA1QqRD/WRy8OTqVhennIZACA=="/>
+        </item>
+        <item>
             <title>261205.0</title>
             <pubDate>Sat, 05 Dec 2026 20:06:21 +0800</pubDate>
             <link>https://github.com/cxa/yilo</link>
@@ -83,32 +101,6 @@
 - 设置按用途分组。Mac 菜单栏可以直接打开主窗口或检查更新。
 ]]></description>
             <enclosure url="https://github.com/cxa/yilo/releases/download/v261123.0/Yilo-261123.0.dmg" length="8358257" type="application/octet-stream" sparkle:edSignature="5Tyj0Fq0QenY7K0OqNpt0T8OwW8Ia31x6WKleyKvTU31g6Leeebhy24x90M7Ijs1b8DXNvX5KG+qMWrZepriAg=="/>
-        </item>
-        <item>
-            <title>261120.0</title>
-            <pubDate>Fri, 20 Nov 2026 21:00:34 +0800</pubDate>
-            <link>https://github.com/cxa/yilo</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
-            <sparkle:version>2611.20.0</sparkle:version>
-            <sparkle:shortVersionString>261120.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[### English
-
-- Yilo has a new electric-blue icon and a matching menu bar symbol. The Chinese versions use the 亦 artwork.
-- Learning records keep their paper-page layout. Jumping between distant entries in the index now lands more consistently.
-- Open and close the writing field with the round button in the lower-right corner.
-- The speaker animates while it reads a translation aloud. Traditional Chinese now uses 🇹🇼.
-- The date button drops the blue outline, and Chats and Bookmarks show their counts next to their headings.
-
-### 简体中文
-
-- 《亦言》换上电光蓝图标和配套的菜单栏图案，简繁中文使用「亦」字图标。
-- 学习记录保留纸页布局，从索引跳到相隔较远的记录时，落点更稳定。
-- 点击右下角的圆形按钮即可展开或收起输入框。
-- 朗读译文时，喇叭会显示声波动效。繁体中文使用 🇹🇼。
-- 日期按钮去掉蓝色描边，追问和收藏的计数与标题同一行。
-]]></description>
-            <enclosure url="https://github.com/cxa/yilo/releases/download/v261120.0/Yilo-261120.0.dmg" length="8959515" type="application/octet-stream" sparkle:edSignature="xh8sjhEkt2O1MqhbgIkJsaRVq7oz2R2RtWR/g+xeQuTaXq71mYL92KmrzuQo91gRA1eSmm15wwLKuxNRKb6xBA=="/>
         </item>
     </channel>
 </rss>

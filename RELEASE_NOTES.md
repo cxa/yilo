@@ -1,5 +1,17 @@
 # Release notes
 
+<!-- release-notes:261220.0:start -->
+## 261220.0
+
+### English
+
+- Click the × in the top-left corner of a translation or refinement notification to dismiss it without opening a learning record.
+
+### 简体中文
+
+- 点击翻译通知或润色提示左上角的「×」就能关闭提示。关闭翻译通知时，不会打开学习记录。
+
+<!-- release-notes:261220.0:end -->
 <!-- release-notes:261205.0:start -->
 ## 261205.0
 
