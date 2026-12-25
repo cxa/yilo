@@ -1,9 +1,5 @@
 # Release notes
 
-> **Yilo is no longer maintained.** Past releases are kept here for reference.
->
-> **《亦言》已下线，不再维护。** 历史版本保留在此，供查阅。
-
 <!-- release-notes:261220.0:start -->
 ## 261220.0
 
