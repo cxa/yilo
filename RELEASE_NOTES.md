@@ -1,5 +1,21 @@
 # Release notes
 
+<!-- release-notes:261226.0:start -->
+## 261226.0
+
+### English
+
+- Choose Clear Water, Editorial, or Native in Settings. The new fish icon and matching notifications carry the look through to the menu bar.
+- Switch between daily records, bookmarks, and chats from the top of the sidebar. The date stays visible as you scroll, and you can move the last record above the illustration to read it.
+- Listen to individual translations or turn on automatic reading for your first learning language when a translation arrives. Starting a new reading stops the previous one.
+
+### 简体中文
+
+- 《亦言》换上了双鱼图标。可在设置中选择「清澈水光」「现代书刊」或「鲜活原生」三种主题，通知也会随主题变换。
+- 在侧栏顶部就能切换每日记录、书签和追问。滚动时日期始终可见，最后一条记录也能滚到插图上方，方便阅读。
+- 可以单独朗读每条译文，也可以开启「自动朗读主语言译文」，收到通知时自动听第一门学习语言的译文。开始新的朗读时，上一段会自动停止。
+
+<!-- release-notes:261226.0:end -->
 <!-- release-notes:261220.0:start -->
 ## 261220.0
 
