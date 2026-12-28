@@ -1,5 +1,17 @@
 # Release notes
 
+<!-- release-notes:261228.0:start -->
+## 261228.0
+
+### English
+
+- When a translation finishes, the two fish in the menu bar glide back into place. If another translation starts along the way, they keep swimming from where they are.
+
+### 简体中文
+
+- 翻译完成时，菜单栏里的两条鱼会顺着原来的方向游回原位，轻轻停下。如果这时又有新的翻译任务，它们会从当前位置接着游。
+
+<!-- release-notes:261228.0:end -->
 <!-- release-notes:261226.0:start -->
 ## 261226.0
 

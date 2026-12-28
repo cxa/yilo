@@ -3,6 +3,24 @@
     <channel>
         <title>YiYan</title>
         <item>
+            <title>261228.0</title>
+            <pubDate>Mon, 28 Dec 2026 13:23:45 +0800</pubDate>
+            <link>https://github.com/cxa/yilo</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2612.28.0</sparkle:version>
+            <sparkle:shortVersionString>261228.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### English
+
+- When a translation finishes, the two fish in the menu bar glide back into place. If another translation starts along the way, they keep swimming from where they are.
+
+### 简体中文
+
+- 翻译完成时，菜单栏里的两条鱼会顺着原来的方向游回原位，轻轻停下。如果这时又有新的翻译任务，它们会从当前位置接着游。
+]]></description>
+            <enclosure url="https://github.com/cxa/yilo/releases/download/v261228.0/Yilo-261228.0.dmg" length="8660816" type="application/octet-stream" sparkle:edSignature="NWk8EutaARVhaCDCF5wsRIy35wLdU/x47fXi86srM7i0ynY9dSNCyQh7Myymbrz9vTkNirmiZ85jaeOG/hpTBw=="/>
+        </item>
+        <item>
             <title>261226.0</title>
             <pubDate>Sat, 26 Dec 2026 17:55:39 +0800</pubDate>
             <link>https://github.com/cxa/yilo</link>
@@ -79,28 +97,6 @@
 - 阅读窗口的标题栏现在能完整显示《亦言》的应用名。
 ]]></description>
             <enclosure url="https://github.com/cxa/yilo/releases/download/v261129.0/Yilo-261129.0.dmg" length="8392759" type="application/octet-stream" sparkle:edSignature="dARocVVa10E71Y/nfw1EiMRriqQ8qRtcdv6qUl0MJihEA8rmmBVhBDTwpqt9EXJ87qt7ncx7F6fD+qtrfl1dAA=="/>
-        </item>
-        <item>
-            <title>261128.0</title>
-            <pubDate>Sat, 28 Nov 2026 21:35:41 +0800</pubDate>
-            <link>https://github.com/cxa/yilo</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/cxa/yilo/blob/main/RELEASE_NOTES.md</sparkle:fullReleaseNotesLink>
-            <sparkle:version>2611.28.0</sparkle:version>
-            <sparkle:shortVersionString>261128.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## English
-
-- The Mac reading window has a centered title and a glass title bar that softly blurs the cards as they scroll behind it.
-- Each record has its own card. Cards alternate paper colors, and new cards gently slide into place as you scroll.
-- Drag the edge of the original-text index to make it wider or narrower. On small windows, the index button shows the current date or collection.
-
-## 简体中文
-
-- Mac 阅读窗口的应用名居中。卡片从液态玻璃标题栏后方滑过，文字会柔和虚化。
-- 每条记录独占一张卡片，两种纸色交替。滚动时，新卡片轻轻向上滑入。
-- 拖动原文索引的边缘即可调整宽度。窄窗口的索引按钮会显示当前日期或收藏、追问等列表名称。
-]]></description>
-            <enclosure url="https://github.com/cxa/yilo/releases/download/v261128.0/Yilo-261128.0.dmg" length="8391416" type="application/octet-stream" sparkle:edSignature="aC3BR0lTKA0Tw1sxJ/5lVwehotRz9TbvlAHUu3grs5QmGc3cU44dWL4XA2kNh0MHd45t9/oy6etLObgE9iH7Dw=="/>
         </item>
     </channel>
 </rss>

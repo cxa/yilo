@@ -1,6 +1,6 @@
 cask "yilo" do
-  version "261226.0"
-  sha256 "fa51a237aef209600825f6bd1c51c60577a15b5e1859c1958b086cee80d6b28d"
+  version "261228.0"
+  sha256 "27d87e0e08aea8ceeae20475f2194fd741702ecc84aea1c603c30ef3494ac2b7"
 
   url "https://github.com/cxa/yilo/releases/download/v#{version}/Yilo-#{version}.dmg"
   name "Yilo"
